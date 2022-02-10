@@ -1,1 +1,1 @@
-Welcome to the algorithm-study-sy wiki!
+코딩테스트 준비를 위한 알고리즘 공부 공간
