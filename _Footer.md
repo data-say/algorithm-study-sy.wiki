@@ -1,1 +1,1 @@
-참고: [Notion 링크](https://leesaeyoon.notion.site/fc65ad81906c4724951d234644f8ef94)
+참고: [Youtube 강의 링크](https://www.youtube.com/watch?v=m-9pAwq1o3w&list=PLRx0vPvlEmdAghTr5mXQxGpHjWqSz0dgC&index=1)
