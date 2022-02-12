@@ -4,4 +4,4 @@
 #### [2. 그리디 & 구현](https://github.com/LeeSaeyoon/algorithm-study-sy/wiki/2.-%EA%B7%B8%EB%A6%AC%EB%94%94-&-%EA%B5%AC%ED%98%84)
 #### [3. DFS & BFS](https://github.com/LeeSaeyoon/algorithm-study-sy/wiki/3.-DFS-&-BFS)
 #### [4. 정렬 알고리즘](https://github.com/LeeSaeyoon/algorithm-study-sy/wiki/4.-%EC%A0%95%EB%A0%AC-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
-#### 5. 이진 탐색
+#### [5. 이진 탐색](https://github.com/LeeSaeyoon/algorithm-study-sy/wiki/5.-%EC%9D%B4%EC%A7%84-%ED%83%90%EC%83%89)
